@@ -58,7 +58,12 @@
     'ia-abdul-rahman': 'abdulrahman',
     'fj-ibrahim': 'fj-ibrahim',
     'de-daniels': 'de-daniels',
-    'm-sani': 'm-sani'
+    'm-sani': 'm-sani',
+    'la-mahmud': 'la-mahmud',
+    'hi-medugu': 'hi-medugu',
+    'm-yahaya': 'm-yahaya',
+    'april': 'april',
+    'bd-aryee': 'bd-aryee'
   };
 
   var STAFF_PORTRAITS = {
@@ -80,7 +85,15 @@
     424: 'k-usman',
     425: 'akuamoah-boateng',
     426: 'egwurube',
-    429: 'farouk'
+    429: 'farouk',
+    360: 'so-uguzo',
+    361: 'hi-medugu',
+    362: 'm-yahaya',
+    363: 'ia-irom',
+    367: 'ge-abbe',
+    371: 'aa-opaleye',
+    372: 'zo-tamunonime',
+    373: 'la-mahmud'
   };
 
   function chiefPortrait(p) {
